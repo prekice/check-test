@@ -1,0 +1,6 @@
+{
+  "name": "check-test",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@supabase/supabase-js": "^2.0.0", "express": "^4.0.0", "react": "^18.0.0" }
+}
